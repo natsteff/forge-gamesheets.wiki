@@ -88,11 +88,13 @@ FORGE scans the folders you provide; it does not rename, move, or edit your sour
 
 **When do I need to rescan?** 
 
-FORGE scans the library when it starts. After that, a scan is needed to pick up files you add, move, change, or remove. Changes you make to a game’s title, categories, links, or other information *inside FORGE* do not require a rescan.
+FORGE scans the library when it starts. It needs another scan to notice files you add, move, change, or remove. Editing a game’s title, categories, links, or other information inside FORGE does not require one.
 
-**Auto Rescan Frequency** is disabled by default, so you can select **Rescan library** whenever your files change. If you enable it, supported local filesystem changes can trigger a scan sooner, while your chosen interval—15 minutes, 30 minutes, 1 hour, 8 hours, or 24 hours—provides a fallback for NAS shares that may not report changes.
+**Auto Rescan Mode** defaults to **Disabled (Manual ONLY)**, so select **Rescan library** after changing library files. **Automatic local-change detection only** starts a scan when FORGE receives a filesystem change event, but has no scheduled fallback; some NAS mounts do not report these events. The timed options—15 minutes, 30 minutes, 1 hour, 8 hours, or 24 hours—use change detection and schedule a scan when no event arrives.
 
-If 10% or more of indexed games or resources appear to have disappeared, FORGE keeps the existing index and asks you to review the removals. Check that a NAS mount is available before confirming.
+Before applying any index changes, FORGE checks how many games and resources appear missing. If either reaches 10%, it applies none of that scan’s changes and asks you to review the removals. Check that your NAS mount is available before confirming. Scans never delete your source files.
+
+
 
 
 **What do I need to back up?**
