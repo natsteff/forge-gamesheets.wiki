@@ -86,7 +86,7 @@ Yes, if each game has a folder directly inside your library folder. You can orga
 FORGE scans the folders you provide; it does not rename, move, or edit your source files. In the standard Docker setup, the resource library is mounted read-only. FORGE stores its database, settings, saved GameSheets, and other managed data in a separate writable directory. See the [[library guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md)] for examples.
 
 
-** When do I need to rescan?** 
+**When do I need to rescan?** 
 
 FORGE scans the library when it starts. After that, a scan is needed to pick up files you add, move, change, or remove. Changes you make to a game’s title, categories, links, or other information *inside FORGE* do not require a rescan.
 
