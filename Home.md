@@ -11,13 +11,13 @@ FORGE GameSheets is a self-hosted home for printable game resources, custom Game
 - **Play live:** Use compatible saved sheets for temporary scoring across devices without changing the reusable source.
 - **Manage a collection:** Add artwork and links, and optionally use BoardGameGeek matching, QR-linked Reprints, and local accounts.
 
-FORGE GameSheets is in beta. See the [[README](https://github.com/natsteff/forge-gamesheets#readme)](https://github.com/natsteff/forge-gamesheets#readme) for its current boundaries and development information.
+FORGE GameSheets is in beta. See the [[README](https://github.com/natsteff/forge-gamesheets#readme)]for its current boundaries and development information.
 
 ## Getting started
 
 ### First: do you need the full application?
 
-If you only want to design and export GameSheets, try [[FGS Studio](https://natsteff.github.io/FGS-Studio/)](https://natsteff.github.io/FGS-Studio/). It runs in your browser without installing the self-hosted application.
+If you only want to design and export GameSheets, try [[FGS Studio](https://natsteff.github.io/FGS-Studio/)]. It runs in your browser without installing the self-hosted application.
 
 Choose the full FORGE GameSheets application when you also want a searchable library of your own game files, saved Designer drafts, and the option to add collection and shared-use features.
 
@@ -29,7 +29,7 @@ Choose the full FORGE GameSheets application when you also want a searchable lib
 
 A NAS is helpful, not required. You can begin with a local library directory and change storage locations later. FORGE GameSheets does not mount or sign in to a NAS itself; the host must have that storage mounted and available.
 
-The [[deployment guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md) provides the actual installation commands, storage permissions, and network settings. Follow that guide rather than treating this page as a substitute for installation instructions.
+The [[deployment guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md)] provides the actual installation commands, storage permissions, and network settings. Follow that guide rather than treating this page as a substitute for installation instructions.
 
 ### Start with the basics
 
@@ -37,15 +37,15 @@ You can start with game folders, a readable library, and a separate writable dat
 
 Without accounts, **everyone who can reach the application has trusted-operator access**. Keep that setup on your own workstation or a network where every person with access is trusted. Do not expose it directly to the public internet.
 
-If you have an existing NAS library, using it as a host-mounted, read-only source is a good starting point: your files remain where they are, while FORGE GameSheets keeps its index and generated data separately. See [[using the resource library](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md) for folder organization and rescanning.
+If you have an existing NAS library, using it as a host-mounted, read-only source is a good starting point: your files remain where they are, while FORGE GameSheets keeps its index and generated data separately. See [[using the resource library](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md)] for folder organization and rescanning.
 
 ### Add features when you need them
 
-- **Share with distinct roles:** Plan HTTPS access, then enable local accounts for Admin, Contributor, and Reader roles. Read [[Accounts and QR access](https://github.com/natsteff/forge-gamesheets/blob/main/docs/ACCOUNTS.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/ACCOUNTS.md) before activating sign-in.
-- **Enrich game entries:** Add BoardGameGeek links manually, or configure an approved API token for optional matching and metadata. See [[BGG API setup](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BGG_API.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BGG_API.md).
-- **Create and play:** Use [[Sheet Designer and LiveSheets](https://github.com/natsteff/forge-gamesheets/blob/main/docs/SHEET_DESIGNER.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/SHEET_DESIGNER.md).
-- **Print QR-linked copies:** Learn how [[Reprints work](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md#view-print-and-reprint)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md#view-print-and-reprint).
-- **Protect your work:** Back up both the original library and the separate application-data directory. See [[Backup and recovery](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md).
+- **Share with distinct roles:** Plan HTTPS access, then enable local accounts for Admin, Contributor, and Reader roles. Read [[Accounts and QR access](https://github.com/natsteff/forge-gamesheets/blob/main/docs/ACCOUNTS.md)] before activating sign-in.
+- **Enrich game entries:** Add BoardGameGeek links manually, or configure an approved API token for optional matching and metadata. See [[BGG API setup](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BGG_API.md)].
+- **Create and play:** Use [[Sheet Designer and LiveSheets](https://github.com/natsteff/forge-gamesheets/blob/main/docs/SHEET_DESIGNER.md)].
+- **Print QR-linked copies:** Learn how [[Reprints work](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md#view-print-and-reprint)].
+- **Protect your work:** Back up both the original library and the separate application-data directory. See [[Backup and recovery](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md)].
 
 ## Frequently asked questions
 
@@ -59,4 +59,4 @@ If you have an existing NAS library, using it as a host-mounted, read-only sourc
 
 **What is the difference between FGS Studio and FORGE GameSheets?** FGS Studio is the browser-only Sheet Designer. The full application adds the self-hosted game-resource library and other collection features.
 
-**Can I put this on the public internet?** Direct public exposure is not recommended. FORGE GameSheets includes user accounts and security controls, but it has not undergone an independent penetration test, and there is no guaranteed security-update schedule appropriate for an internet-facing service. Those controls should not be treated as proof that public deployment is safe. Do not forward the application port from your router. Remote access through a properly secured VPN is an option if you understand and accept responsibility for configuring, updating, and protecting the VPN, host, and application. See the [[deployment guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md) for the supported access boundaries.
+**Can I put this on the public internet?** Direct public exposure is not recommended. FORGE GameSheets includes user accounts and security controls, but it has not undergone an independent penetration test, and there is no guaranteed security-update schedule appropriate for an internet-facing service. Those controls should not be treated as proof that public deployment is safe. Do not forward the application port from your router. Remote access through a properly secured VPN is an option if you understand and accept responsibility for configuring, updating, and protecting the VPN, host, and application. See the [[deployment guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md)] for the supported access boundaries.
