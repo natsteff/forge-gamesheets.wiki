@@ -60,3 +60,24 @@ If you have an existing NAS library, using it as a host-mounted, read-only sourc
 **What is the difference between FGS Studio and FORGE GameSheets?** FGS Studio is the browser-only Sheet Designer. The full application adds the self-hosted game-resource library and other collection features.
 
 **Can I put this on the public internet?** Direct public exposure is not recommended. FORGE GameSheets includes user accounts and security controls, but it has not undergone an independent penetration test, and there is no guaranteed security-update schedule appropriate for an internet-facing service. Those controls should not be treated as proof that public deployment is safe. Do not forward the application port from your router. Remote access through a properly secured VPN is an option if you understand and accept responsibility for configuring, updating, and protecting the VPN, host, and application. See the [[deployment guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/deployment.md)] for the supported access boundaries.
+
+
+**Can I use my existing folder structure?** Yes, if each game has a folder directly inside your library folder. You can organize files in subfolders beneath each game. Files placed directly in the library root are not indexed as game resources.
+
+FORGE scans the folders you provide; it does not rename, move, or edit your source files. In the standard Docker setup, the resource library is mounted read-only. FORGE stores its database, settings, saved GameSheets, and other managed data in a separate writable directory. See the [[library guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md) for examples.
+
+** When do I need to rescan?** FORGE scans the library when it starts. After that, a scan is needed to pick up files you add, move, change, or remove. Changes you make to a game’s title, categories, links, or other information *inside FORGE* do not require a rescan.
+
+**Auto Rescan Frequency** is disabled by default, so you can select **Rescan library** whenever your files change. If you enable it, supported local filesystem changes can trigger a scan sooner, while your chosen interval—15 minutes, 30 minutes, 1 hour, 8 hours, or 24 hours—provides a fallback for NAS shares that may not report changes.
+
+If 10% or more of indexed games or resources appear to have disappeared, FORGE keeps the existing index and asks you to review the removals. Check that a NAS mount is available before confirming.
+
+** What do I need to back up? **Back up two locations: your **source library** and FORGE’s **complete application-data directory**. The library contains your original resources. Application data contains saved Designer drafts, uploaded artwork, and the database that holds settings, accounts, categories, links, and other organization.
+
+A metadata export contains only selected information; it is not a substitute for either backup. For a consistent filesystem copy of application data, stop FORGE first. See [[Backup and recovery](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md).
+
+** Are GameSheets private to each account?** No. Saved Sheet Designer drafts are shared across the installation, including when accounts are enabled. People with Designer access work with the same saved sheets; they are not kept in separate personal libraries. Back up application data, and export important `.fgs` sheets separately before substantial shared edits or deletion.
+
+** Are games included? ** No. FORGE does not include playable games or a preloaded game catalog. It creates game entries from the folders in the library you provide.
+
+** Are PDFs included?** No. FORGE does not bundle rulebooks, score sheets, or other game-resource PDFs. You provide files you have the right to use. FORGE indexes them without changing the originals.
