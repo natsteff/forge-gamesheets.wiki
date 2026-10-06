@@ -95,23 +95,23 @@ FORGE scans the library when it starts. After that, a scan is needed to pick up 
 If 10% or more of indexed games or resources appear to have disappeared, FORGE keeps the existing index and asks you to review the removals. Check that a NAS mount is available before confirming.
 
 
-** What do I need to back up? **
+**What do I need to back up?**
 
 Back up two locations: your **source library** and FORGE’s **complete application-data directory**. The library contains your original resources. Application data contains saved Designer drafts, uploaded artwork, and the database that holds settings, accounts, categories, links, and other organization.
 
 A metadata export contains only selected information; it is not a substitute for either backup. For a consistent filesystem copy of application data, stop FORGE first. See [[Backup and recovery](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md)](https://github.com/natsteff/forge-gamesheets/blob/main/docs/BACKUP_AND_RECOVERY.md).
 
 
-** Are GameSheets private to each account?** 
+**Are GameSheets private to each account?** 
 
 No. Saved Sheet Designer drafts are shared across the installation, including when accounts are enabled. People with Designer access work with the same saved sheets; they are not kept in separate personal libraries. Back up application data, and export important `.fgs` sheets separately before substantial shared edits or deletion.
 
 
-** Are games included? ** 
+**Are games included?** 
 
 No. FORGE does not include playable games or a preloaded game catalog. It creates game entries from the folders in the library you provide.
 
 
-** Are PDFs included?** 
+**Are PDFs included?** 
 
 No. FORGE does not bundle rulebooks, score sheets, or other game-resource PDFs. You provide files you have the right to use. FORGE indexes them without changing the originals.
