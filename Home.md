@@ -1,4 +1,4 @@
-# FORGE GameSheets
+# FORGE GameSheets BETA
 
 **Collect. Create. Print. Play. Or Go Live with LiveSheets.**
 
@@ -11,7 +11,7 @@ FORGE GameSheets is a self-hosted home for printable game resources, custom Game
 - **Play live:** Use compatible saved sheets for temporary scoring across devices without changing the reusable source.
 - **Manage a collection:** Add artwork and links, and optionally use BoardGameGeek matching, QR-linked Reprints, and local accounts.
 
-FORGE GameSheets is in beta. See the [[README](https://github.com/natsteff/forge-gamesheets#readme)]for its current boundaries and development information.
+FORGE GameSheets is in beta. See the [[README](https://github.com/natsteff/forge-gamesheets#readme)] for its current boundaries and development information.
 
 ## Getting started
 
