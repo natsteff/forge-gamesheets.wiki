@@ -83,6 +83,10 @@ Direct public exposure is not recommended. FORGE GameSheets includes user accoun
 
 Yes, if each game has a folder directly inside your library folder. You can organize files in subfolders beneath each game. Files placed directly in the library root are not indexed as game resources.
 
+If your collection is not grouped by game yet, create an Unsorted/ folder inside the library and place those files there. FORGE treats Unsorted like any other game folder. As you organize the collection, move files into game folders and rescan.
+
+TIP - An AI assistant could help identify likely games from filenames or document contents and generate a proposed sorting plan or local script. Back up the library first, review every proposed destination, and run the script in preview or dry-run mode before allowing it to move files. Consider privacy and usage rights before sharing documents with a cloud AI service.
+
 FORGE scans the folders you provide; it does not rename, move, or edit your source files. In the standard Docker setup, the resource library is mounted read-only. FORGE stores its database, settings, saved GameSheets, and other managed data in a separate writable directory. See the [[library guide](https://github.com/natsteff/forge-gamesheets/blob/main/docs/LIBRARY_GUIDE.md)] for examples.
 
 
